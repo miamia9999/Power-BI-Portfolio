@@ -23,6 +23,7 @@ The report uses a star schema connecting four fact tables ('Accommodation', 'Occ
 ### 1. Passenger Volumes
 Tracks air passenger traffic across Finnish airports and flight types (domestic vs. international).
 - **Key Insights:** Total passenger volume reached **79M** (**+4.43% YoY**), with international passengers making up **79.6%** (63M vs. 16M domestic). Helsinki Airport dominates passenger volume nationwide.
+  
 ![Passenger Volumes Dashboard](Passenger_volume_dashboard.png)
 
 ### 2. Accommodation Statistics
