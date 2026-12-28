@@ -1,4 +1,4 @@
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0042fcd8-1014-4942-ab90-63f4a56150b7" /># Finland Tourism Market Overview - Power BI Dashboard
+# Finland Tourism Market Overview - Power BI Dashboard
 
 An interactive Business Intelligence report built with **Power BI Desktop** to provide key insights into the Finnish tourism market for tourism entrepreneurs from South America.
 
@@ -53,5 +53,7 @@ Combines occupancy rates, average room prices, seasonality, and regional distrib
 
 ## Author
 **Awoniyi Peace**: Business IT Graduate, Haaga-Helia University of Applied Sciences (Helsinki, Finland)
+
 **Mai Huynh**: Business IT Graduate, Haaga-Helia University of Applied Sciences (Helsinki, Finland)
+
 **Kaur yashnoor**: Business IT Graduate, Haaga-Helia University of Applied Sciences (Helsinki, Finland)
